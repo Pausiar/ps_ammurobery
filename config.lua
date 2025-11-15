@@ -171,12 +171,12 @@ Config.Animations = {
     breaking = { -- Para romper vitrinas
         dict = 'missheist_jewel',
         anim = 'smash_case',
-        duration = 1000 -- 1 segundo
+        duration = 2000 -- 2 segundo
     },
     robbing = { -- Para robar estanterías y cajas
         dict = 'anim@heists@ornate_bank@grab_cash_heels',
         anim = 'grab',
-        duration = 1000 -- 1 segundo por caja
+        duration = 1500 -- 1.5 segundo por caja
     },
     register = { -- Para robar caja registradora
         dict = 'oddjobs@shop_robbery@rob_till',
